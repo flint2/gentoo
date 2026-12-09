@@ -51,10 +51,10 @@ src_install() {
 	dodir "${appdir}"
 	cp -r "${S}"/. "${ED}${appdir}" || die "Failed to install application files"
 
-	fperms 0755 "${appdir}/antigravity" "${appdir}/chrome_crashpad_handler"
+	fperms 0755 "${appdir}/antigravity-app" "${appdir}/chrome_crashpad_handler"
 	fperms 4755 "${appdir}/chrome-sandbox"
 
-	dosym "${appdir}/antigravity" /usr/bin/antigravity-hub
+	dosym "${appdir}/antigravity-app" /usr/bin/antigravity-hub
 
 	newicon "${FILESDIR}/${PN}.png" antigravity-hub.png
 
